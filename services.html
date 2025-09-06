@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Bhadwa | Services</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    <meta name="keywords" content="Bhadwa Agrofed, agricultural services, farmer support, farming solutions">
+    <script
+        type="application/x-javascript"> addEventListener("load", function () { setTimeout(hideURLbar, 0); }, false); function hideURLbar() { window.scrollTo(0, 1); } </script>
+    <!-- bootstrap-css -->
+    <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
+    <!--// bootstrap-css -->
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css" type="text/css" media="all" />
+    <!--// css -->
+    <!-- font-awesome icons -->
+    <link href="css/font-awesome.css" rel="stylesheet">
+    <!-- //font-awesome icons -->
+    <!-- font -->
+    <link href="http://fonts.googleapis.com/css?family=Playball&amp;subset=latin-ext" rel="stylesheet">
+    <link
+        href="http://fonts.googleapis.com/css?family=Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+    <link href='http://fonts.googleapis.com/css?family=Roboto+Condensed:400,700italic,700,400italic,300italic,300'
+        rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- //font -->
+    <script src="js/jquery-1.11.1.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script type="text/javascript">
+        jQuery(document).ready(function ($) {
+            $(".scroll").click(function (event) {
+                event.preventDefault();
+                $('html,body').animate({ scrollTop: $(this.hash).offset().top }, 1000);
+            });
+        });
+    </script>
+    <style>
+        /* Additional styles for services page */
+        .services-banner {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/services-banner.jpg') no-repeat center;
+            background-size: cover;
+            padding: 100px 0;
+            color: white;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .services-banner h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+        
+        .services-banner p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 18px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+        
+        .services-section {
+            padding: 50px 0;
+        }
+        
+        .service-category {
+            margin-bottom: 50px;
+        }
+        
+        .service-category h3 {
+            color: #4CAF50;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #4CAF50;
+            display: inline-block;
+        }
+        
+        .service-item {
+            background: #f9f9f9;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            height: 100%;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+        
+        .service-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+        
+        .service-icon {
+            font-size: 40px;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+        
+        .service-title {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        
+        .service-desc {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .service-features {
+            margin-top: 15px;
+        }
+        
+        .service-features li {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 8px;
+            list-style-type: none;
+            position: relative;
+            padding-left: 25px;
+        }
+        
+        .service-features li:before {
+            content: "✓";
+            color: #4CAF50;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        
+        .benefits-section {
+            background: #f5f5f5;
+            padding: 60px 0;
+        }
+        
+        .benefit-box {
+            text-align: center;
+            padding: 25px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+            height: 100%;
+        }
+        
+        .benefit-icon {
+            font-size: 36px;
+            color: #4CAF50;
+            margin-bottom: 15px;
+        }
+        
+        .cta-section {
+            background: #4CAF50;
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #4CAF50;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            margin-top: 20px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background: #f1f1f1;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-decoration: none;
+            color: #4CAF50;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- banner -->
+    <div class="banner about-banner">
+				<div class="header">
+					<div class="container">
+						<div class="header-left">
+							<div class="w3layouts-logo">
+
+								<div class="logo">
+									<img src="./images/logo.png" alt="Aerial view of construction site">
+								</div>
+								<!-- <a href="index.html">Harvest <span><sup>Life</sup></span></a> -->
+
+							</div>
+						</div>
+						<div class="header-right">
+							<div class="agileinfo-social-grids">
+								<ul>
+								</li>
+								<li>
+									<a
+										href="https://www.facebook.com/profile.php?id=61580348310771"
+										aria-label="Facebook" target="_blank">
+										<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+											fill="currentColor" class="fa fa-facebook" viewBox="0 0 16 16">
+											<path
+												d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951" />
+										</svg>
+									</a>
+								</li>
+								<li>
+									<a href="https://www.instagram.com/bhadwaagrofed?igsh=c2xlZDdseWg3Zng5"
+										aria-label="Instagram"
+										target="_blank">
+										<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+											fill="currentColor" class="fa fa-instagram" viewBox="0 0 16 16">
+											<path
+												d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334" />
+										</svg>
+									</a>
+								</li>
+								<li>
+									<a href="https://chat.whatsapp.com/KncrSLPk5WWE3OqBTervFz?mode=ems_wa_c"
+										aria-label="Whatsapp"
+										target="_blank">
+										<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+											fill="currentColor" class="fa fa-whatsapp">
+											<path
+												d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
+										</svg>
+									</a>
+								</li>
+								<li>
+									<a href="https://www.youtube.com/channel/UCyo-beYK4h1IDEmYFMGW_8w" aria-label="Youtube"
+										target="_blank">
+										<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+											fill="currentColor" class="fa fa-youtube" viewBox="0 0 16 16">
+											<path
+												d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z" />
+										</svg>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="clearfix"> </div>
+				</div>
+			</div>
+			<div class="header-bottom">
+				<div class="container">
+					<div class="top-nav">
+						<nav class="navbar navbar-default">
+							<div class="navbar-header">
+								<button type="button" class="navbar-toggle collapsed"
+									data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+									<span class="sr-only">Toggle navigation</span>
+									<span class="icon-bar"></span>
+									<span class="icon-bar"></span>
+									<span class="icon-bar"></span>
+								</button>
+							</div>
+							<!-- Collect the nav links, forms, and other content for toggling -->
+							<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+								<ul class="nav navbar-nav">
+									<li><a  href="index.html">Home</a></li>
+									<li><a href="about.html">About</a></li>
+                                    <li><a href="products.html">Products</a></li>
+                                    <li><a class="active list-border" href="services.html">Services</a></li>
+									<li><a href="gallery.html">Gallery</a></li>
+									<li><a class="list-border1" href="contact.html">Contact</a></li>
+								</ul>
+								<div class="clearfix"> </div>
+							</div>
+						</nav>
+					</div>
+				</div>
+			</div>
+    </div>
+    <!-- //banner -->
+
+    <!-- Services Banner -->
+    <div class="products-banner">
+        <div class="w3l-about-heading">
+			<h2>Our<span>services</span></h2>
+		</div>
+    </div>
+    <!-- //Services Banner -->
+
+    <!-- Services Section -->
+    <div class="services-section">
+        <div class="container">
+            <!-- Agricultural Consulting -->
+            <div class="service-category text-center">
+                <h3><i class="fa fa-seedling"></i> Agricultural Consulting Services</h3>
+                <div class="row">
+                    <div class="col-md-4 col-sm-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fa fa-clipboard-list"></i>
+                            </div>
+                            <h4 class="service-title">Farm Planning & Management</h4>
+                            <p class="service-desc">Comprehensive farm assessment and customized planning for optimal productivity and sustainability.</p>
+                            <ul class="service-features">
+                                <li>Crop rotation planning</li>
+                                <li>Resource optimization</li>
+                                <li>Seasonal activity scheduling</li>
+                                <li>Budget and cost analysis</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fa fa-vial"></i>
+                            </div>
+                            <h4 class="service-title">Soil Health Analysis</h4>
+                            <p class="service-desc">Scientific soil testing and recommendations for improved fertility and crop yield.</p>
+                            <ul class="service-features">
+                                <li>Comprehensive soil testing</li>
+                                <li>Nutrient deficiency analysis</li>
+                                <li>pH level assessment</li>
+                                <li>Customized amendment plans</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fa fa-tint"></i>
+                            </div>
+                            <h4 class="service-title">Irrigation Planning</h4>
+                            <p class="service-desc">Efficient water management solutions tailored to your crops and local conditions.</p>
+                            <ul class="service-features">
+                                <li>Water requirement assessment</li>
+                                <li>System design and installation</li>
+                                <li>Drip irrigation solutions</li>
+                                <li>Water conservation techniques</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Training & Education -->
+            <div class="service-category text-center">
+                <h3><i class="fa fa-graduation-cap"></i> Training & Education</h3>
+                <div class="row">
+                    <div class="col-md-4 col-sm-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fa fa-chalkboard-teacher"></i>
+                            </div>
+                            <h4 class="service-title">Workshops & Seminars</h4>
+                            <p class="service-desc">Interactive learning sessions on modern agricultural practices and techniques.</p>
+                            <ul class="service-features">
+                                <li>Expert-led sessions</li>
+                                <li>Latest farming techniques</li>
+                                <li>Hands-on demonstrations</li>
+                                <li>Q&A with specialists</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4 class="service-title">On-Field Training</h4>
+                            <p class="service-desc">Practical, hands-on training conducted directly in the field for real-world experience.</p>
+                            <ul class="service-features">
+                                <li>Practical skill development</li>
+                                <li>Problem-solving sessions</li>
+                                <li>Equipment operation training</li>
+                                <li>Season-specific guidance</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fa fa-book"></i>
+                            </div>
+                            <h4 class="service-title">Resource Materials</h4>
+                            <p class="service-desc">Comprehensive educational materials for continuous learning and reference.</p>
+                            <ul class="service-features">
+                                <li>Technical guides and manuals</li>
+                                <li>Seasonal advisory bulletins</li>
+                                <li>Digital learning resources</li>
+                                <li>Best practices documentation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Technology Solutions -->
+            <div class="service-category text-center">
+                <h3><i class="fa fa-microchip"></i> Technology Solutions</h3>
+                <div class="row">
+                    <div class="col-md-4 col-sm-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fa fa-drone"></i>
+                            </div>
+                            <h4 class="service-title">Drone Technology Services</h4>
+                            <p class="service-desc">Advanced drone applications for precision agriculture and farm monitoring.</p>
+                            <ul class="service-features">
+                                <li>Crop health monitoring</li>
+                                <li>Precision spraying services</li>
+                                <li>Field mapping and surveying</li>
+                                <li>Yield estimation</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fa fa-mobile-alt"></i>
+                            </div>
+                            <h4 class="service-title">Digital Farming Solutions</h4>
+                            <p class="service-desc">Technology-driven tools for modern farm management and decision support.</p>
+                            <ul class="service-features">
+                                <li>Farm management software</li>
+                                <li>Weather advisory systems</li>
+                                <li>Mobile applications</li>
+                                <li>Market price tracking</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="service-item">
+                            <div class="service-icon">
+                                <i class="fa fa-satellite-dish"></i>
+                            </div>
+                            <h4 class="service-title">Precision Agriculture</h4>
+                            <p class="service-desc">Data-driven farming approaches for optimized resource use and increased efficiency.</p>
+                            <ul class="service-features">
+                                <li>GPS-guided equipment</li>
+                                <li>Variable rate technology</li>
+                                <li>Remote sensing applications</li>
+                                <li>Data analytics for farming</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- //Services Section -->
+
+    <!-- Benefits Section -->
+    <div class="benefits-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <h3>Why Choose Our Services?</h3>
+                    <p>We are committed to delivering exceptional value to farmers through our comprehensive service offerings</p>
+                </div>
+            </div>
+            <div class="row" style="margin-top: 40px;">
+                <div class="col-md-3 col-sm-6">
+                    <div class="benefit-box">
+                        <div class="benefit-icon">
+                            <i class="fa fa-users"></i>
+                        </div>
+                        <h4>Expert Team</h4>
+                        <p>Our team comprises experienced agricultural specialists with decades of combined expertise.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="benefit-box">
+                        <div class="benefit-icon">
+                            <i class="fa fa-leaf"></i>
+                        </div>
+                        <h4>Sustainable Solutions</h4>
+                        <p>We promote environmentally friendly practices that ensure long-term farm viability.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="benefit-box">
+                        <div class="benefit-icon">
+                            <i class="fa fa-hand-holding-usd"></i>
+                        </div>
+                        <h4>Cost Effective</h4>
+                        <p>Our services are designed to your return on investment through improved efficiency.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="benefit-box">
+                        <div class="benefit-icon">
+                            <i class="fa fa-headset"></i>
+                        </div>
+                        <h4>Continuous Support</h4>
+                        <p>We provide ongoing assistance and follow-up to ensure the success of our farmers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- //Benefits Section -->
+
+    <!-- CTA Section -->
+    <div class="cta-section">
+        <div class="container">
+            <h3>Ready to Transform Your Farming Experience?</h3>
+            <p>Contact us today to learn how our services can help you achieve better yields and sustainable growth</p>
+            <a href="contact.html" class="cta-button">Get In Touch</a>
+        </div>
+    </div>
+    <!-- //CTA Section -->
+
+    <!-- footer -->
+<footer class="footer-section">
+			<div class="container">
+				<div class="footer-cta pt-5 pb-5">
+					<div class="row">
+						<div class="col-xl-4 col-md-4 mb-30">
+							<div class="single-cta">
+								<i class="fas fa-map-marker-alt"></i>
+								<div class="cta-text">
+									<h4>Address</h4>
+									<span>BHADWA AGROFED PRODUCER COMPANY LIMITED is C/O Jadeja Raghvendrasinhji Bhadwa, Kotda, Sangani, , Rajkot, Gujarat, India - 360030.</span>
+								</div>
+							</div>
+						</div>
+						<div class="col-xl-4 col-md-4 mb-30">
+							<div class="single-cta">
+								<i class="fas fa-phone"></i>
+								<div class="cta-text">
+									<h4>Contact</h4>
+									<span>+91 97263 30388</span>
+									
+								</div>
+							</div>
+						</div>
+						<div class="col-xl-4 col-md-4 mb-30">
+							<div class="single-cta">
+								<i class="far fa-envelope-open"></i>
+								<div class="cta-text">
+									<h4>E-mail</h4>
+									<span>bhadwaagrofed@gmail.com</span>
+								</div>
+							</div>
+					</div>
+				</div>
+				<div class="footer-content pt-5 pb-5">
+					<div class="row">
+						<div class="col-xl-6 col-lg-6 mb-50">
+							<div class="footer-widget">
+								
+								<div class="footer-logo">
+									<a href="index.html"><img src="./images/logo.png" alt="Aerial view of construction site">
+									</a>
+								</div>
+								<div class="footer-text">
+									<p>Empower Farmer Producer Organizations through entrepreneurial development for socio-economic advancement of member-farmers.</p>
+								</div>
+								<div class="footer-social-icon">
+									<span>Follow us</span>
+									<a href="https://www.facebook.com/profile.php?id=61580348310771"><i class="fab fa-facebook-f facebook-bg"></i></a>
+									<a href="https://chat.whatsapp.com/KncrSLPk5WWE3OqBTervFz?mode=ems_wa_c"><i class="fab fa-whatsapp whatsapp-bg"></i></a>
+									<a href="https://www.instagram.com/bhadwaagrofed?igsh=c2xlZDdseWg3Zng5"><img src="images/insta.png" alt=""></i></a>
+									<a href="https://www.youtube.com/channel/UCyo-beYK4h1IDEmYFMGW_8w"><i class="fab fa-youtube youtube-bg"></i></a>
+
+								</div>
+							</div>
+						</div>
+				
+					</div>
+				</div>
+			</div>
+			<div class="copyright-area">
+				<div class="container">
+					<div class="row">
+						<div class="col-xl-6 col-lg-6 text-center text-lg-left">
+							<div class="copyright-text">
+								<p>Copyright &copy; 2025, All Right Reserved</p>
+							</div>
+						</div>
+						<div class="col-xl-6 col-lg-6 d-none d-lg-block text-right">
+							<div class="footer-menu">
+								<ul>
+									<li><a href="index.html">Home</a></li>
+									<li><a href="about.html">About</a></li>
+									<li><a href="products.html">Products</a></li>
+									<li><a href="services.html">Services</a></li>
+									<li><a href="gallery.html">Gallery</a></li>
+									<li><a href="contact.html">Contact Us</a></li>
+									
+								    
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+    <!-- //footer -->
+
+    <script src="js/responsiveslides.min.js"></script>
+    <script src="js/SmoothScroll.min.js"></script>
+    <script type="text/javascript" src="js/move-top.js"></script>
+    <script type="text/javascript" src="js/easing.js"></script>
+    <!-- here stars scrolling icon -->
+    <script type="text/javascript">
+        $(document).ready(function () {
+            /*
+                var defaults = {
+                containerID: 'toTop', // fading element id
+                containerHoverID: 'toTopHover', // fading element hover id
+                scrollSpeed: 1200,
+                easingType: 'linear' 
+                };
+            */
+
+            $().UItoTop({ easingType: 'easeOutQuart' });
+
+        });
+    </script>
+    <!-- //here ends scrolling icon -->
+</body>
+
+</html>
